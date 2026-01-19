@@ -1,0 +1,75 @@
+/* ================= GLOBAL ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+}
+
+/* Common box style */
+.box {
+    background-color: #a4e7d1;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid #585705;
+}
+
+/* ================= FLEX NAVIGATION ================= */
+/*
+display: flex            -> flexbox start
+justify-content: center  -> horizontal center
+flex-wrap: wrap          -> mobile me next line
+*/
+.nav-flex {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-flex a {
+    text-decoration: none;
+    color: #1b1608;
+    font-weight: bold;
+}
+
+/* ================= SKILLS FLEX ================= */
+/*
+flex-wrap: wrap -> screen chhoti thase to cards niche jay
+*/
+.skills-flex {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    border: 2px solid #e94747;
+    padding: 15px;
+    width: 120px;
+    text-align: center;
+}
+
+/* ================= PROJECT CARDS ================= */
+.card-flex {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/*
+flex: 1 1 200px
+1 -> grow
+1 -> shrink
+200px -> minimum width
+*/
+.card {
+    border: 2px solid #420f0f;
+    padding: 20px;
+    flex: 1 1 200px;
+    text-align: center;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+}

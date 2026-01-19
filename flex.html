@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Responsive Profile - Flexbox</title>
+    <link rel="stylesheet" href="flex.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="box">
+        <h1>Mehul Jambukiya</h1>
+        <p>Web Development Intern</p>
+    </header>
+
+    <!-- FLEX NAVIGATION BAR -->
+    <!-- Parent = nav (flex) -->
+    <nav class="nav-flex box">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ABOUT -->
+    <section id="about" class="box">
+        <h2>About Me</h2>
+        <p>
+            I am learning Flexbox to build responsive layouts
+            that work well on all screen sizes.
+        </p>
+    </section>
+
+    <!-- SKILLS (FLEX CARDS) -->
+    <section id="skills" class="box">
+        <h2>Skills</h2>
+
+        <!-- Parent Flex Container -->
+        <div class="skills-flex">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">Flexbox</div>
+            <div class="skill-card">JavaScript</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS (CARDS USING FLEX) -->
+    <section id="projects" class="box">
+        <h2>Projects</h2>
+
+        <!-- Parent Flex Container -->
+        <div class="card-flex">
+            <div class="card">Profile Page</div>
+            <div class="card">CSS Styling</div>
+            <div class="card">Flexbox Layout</div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="box">
+        <h2>Contact</h2>
+        <p>Email: example@gmail.com</p>
+        <p>Mobile: 9XXXXXXXXX</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="box">
+        <p>© 2026 Gautam Shrimali</p>
+    </footer>
+
+</body>
+
+</html>
